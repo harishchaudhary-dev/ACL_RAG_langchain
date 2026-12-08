@@ -1,0 +1,14 @@
+[project]
+name = "acl-rag-langchain"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "deepagents>=0.7.46",
+    "dotenv>=0.9.9",
+    "langchain-text-splitters>=1.2.0",
+    "langchain[openai]>=1.5.2",
+    "numpy>=2.5.5",
+    "requests>=2.34.2",
+]
